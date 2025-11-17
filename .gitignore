@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+dist/
+build/
+coverage/
+tmp/
+temp/
+*.log
+npm-debug.log*
+yarn-error.log*
+.vscode/
+.idea/
+
